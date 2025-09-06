@@ -40,6 +40,7 @@ public:
         }
         cout << "Total: Rs " << calculateTotal() << endl;
     }
+    
 
     // 3. Violating SRP - Saves to DB (Should be in a separate class)
     void saveToDatabase() {
